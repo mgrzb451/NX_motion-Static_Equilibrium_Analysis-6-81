@@ -1,6 +1,7 @@
 # NX Motion Simulation - Static Equilibrium Analysis
 
 Based on a problem from Hibbeler's Statics
+
 <img src="https://github.com/mgrzb451/NX_motion-Static_Equilibrium_Analysis-6-81/blob/main/assets/stat0b.jpg" />
 
 # Model
